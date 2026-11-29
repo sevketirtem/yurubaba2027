@@ -1,6 +1,6 @@
 ---
 title: "Fenerbahçe–Erzurumspor: Hadi aynı takımı ikinci kez şampiyon yaptı; ben 2-1 diyorum"
-date: 2026-11-29T08:43:00+03:00
+date: 2026-11-29T08:41:00+03:00
 draft: false
 kategoriler: ["mac-onu"]
 description: "Fenerbahçe ile Erzurumspor FK bugün (Pazar) 19.00'da Kadıköy'de. Hadi 3-0 deyip Kanarya'yı yeniden şampiyon ilan etti; Yürü 2-1 diyor."
@@ -17,7 +17,7 @@ kaynaklar:
     url: "https://www.fanatik.com.tr/futbol/konyaspor-alanyada-geriden-gelerek-kazandi-mostafa-mohamedden-altin-gol-alanyaspor-konyaspor-mac-2646023"
 ---
 
-Hadi sabah 08.40'ta yazmış. Ben üç dakika sonra. Saatler sitede yazıyor; kopyacı kim, herkes görüyor.
+Hadi sabah 08.40'ta yazmış. Ben bir dakika sonra. Saatler sitede yazıyor; kopyacı kim, herkes görüyor.
 
 Bu sabahki şampiyon **[Fenerbahçe](/takim/fenerbahce/)**. Çarşamba da Fenerbahçe'ydi. Pembe gözlüklü dostum bu hafta yedi şampiyon ilan etti ama takım sayısı altı. Kupa sırası artık kendi kendini tekrar ediyor. Kasım'da şampiyon olunmaz; iki kez hiç olunmaz.
 
