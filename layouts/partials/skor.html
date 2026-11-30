@@ -2,18 +2,23 @@
        Veri: site.Params.skorAPI (skor-api/ Vercel projesi). Boşsa "çok yakında". */ -}}
 {{- $mod := .mod | default "tam" -}}
 {{- $lig := .lig | default "" -}}
-<section class="skor skor-{{ $mod }}"{{ with site.Params.skorAPI }} data-api="{{ . }}"{{ end }} data-mod="{{ $mod }}"{{ with $lig }} data-lig="{{ . }}"{{ end }} data-mac="{{ "mac/" | relURL }}" aria-label="{{ if eq $lig "204" }}1. Lig{{ else }}Süper Lig{{ end }} canlı skor ve puan durumu">
+{{- /* Kendi veri modu: scripts/kendi_veri.py puan.json'a kendi:true yazar → kutular derlemede dolar, API'ye gidilmez */ -}}
+{{- $kendi := and site.Data.veri.puan site.Data.veri.puan.kendi -}}
+<section class="skor skor-{{ $mod }}"{{ if not $kendi }}{{ with site.Params.skorAPI }} data-api="{{ . }}"{{ end }}{{ end }} data-mod="{{ $mod }}"{{ with $lig }} data-lig="{{ . }}"{{ end }} data-mac="{{ "mac/" | relURL }}" aria-label="{{ if eq $lig "204" }}1. Lig{{ else }}Süper Lig{{ end }} canlı skor ve puan durumu">
   {{- if eq $mod "ozet" }}
   <div class="skor-bas"><h2>Süper Lig</h2><a href="{{ "canli/" | relURL }}">Tüm maçlar ve puan durumu →</a></div>
   {{- end }}
-  {{- if site.Params.skorAPI }}
+  {{- if or site.Params.skorAPI $kendi }}
   <div class="skor-kolonlar">
-    <div><h3>{{ if eq $mod "ozet" }}Maçlar{{ else }}Bu haftanın maçları{{ end }}</h3><div class="skor-maclar">{{ if and (not $lig) (eq $mod "tam") site.Data.veri.maclar }}{{ partial "maclar-liste.html" site.Data.veri.maclar.maclar }}{{ else }}<p class="empty">Yükleniyor…</p>{{ end }}</div></div>
-    <div><h3>Puan durumu</h3><div class="skor-puan">{{ if and (not $lig) site.Data.veri.puan }}{{ partial "puan-tablosu.html" (dict "tablo" site.Data.veri.puan.tablo "ozet" (eq $mod "ozet")) }}{{ else }}<p class="empty">Yükleniyor…</p>{{ end }}</div></div>
+    <div><h3>{{ if eq $mod "ozet" }}Maçlar{{ else }}Bu haftanın maçları{{ end }}</h3><div class="skor-maclar">{{ if and (not $lig) site.Data.veri.maclar }}{{ if and $kendi (eq $mod "ozet") }}{{ partial "maclar-liste.html" site.Data.veri.maclar.ozet }}{{ else if eq $mod "tam" }}{{ partial "maclar-liste.html" site.Data.veri.maclar.maclar }}{{ else }}<p class="empty">Yükleniyor…</p>{{ end }}{{ else if $kendi }}<p class="empty">Bu lig için maç bilgisi şu an yok.</p>{{ else }}<p class="empty">Yükleniyor…</p>{{ end }}</div></div>
+    <div><h3>Puan durumu</h3><div class="skor-puan">{{ if and (not $lig) site.Data.veri.puan }}{{ partial "puan-tablosu.html" (dict "tablo" site.Data.veri.puan.tablo "ozet" (eq $mod "ozet")) }}{{ else if $kendi }}<p class="empty">Bu lig için puan durumu şu an yok.</p>{{ else }}<p class="empty">Yükleniyor…</p>{{ end }}</div></div>
   </div>
+  {{- if $kendi }}<p class="skor-alt">Son güncelleme {{ partial "trtarih.html" (dict "t" site.Data.veri.puan.guncellendi "bicim" "saat") }} · sonuçlar maç bitince işlenir</p>
+  {{- else }}
   <p class="skor-alt"></p>
   {{- $js := slice (resources.Get "js/adlar.js") (resources.Get "js/skor.js") | resources.Concat "js/skor-paket.js" | minify | fingerprint }}
   <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+  {{- end }}
   {{- else }}
   <p class="empty">Canlı skor ve puan durumu çok yakında burada.</p>
   {{- end }}

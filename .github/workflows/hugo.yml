@@ -50,6 +50,12 @@ jobs:
       # Skor API'sinden verileri çeker, maç sayfalarını üretir (scripts/veri_cek.py); hata derlemeyi durdurmaz
       - name: Verileri çek
         run: python3 scripts/veri_cek.py
+      # API-Football aboneliği bitti (25 Kasım): puan durumu ve maçlar Hadi Baba'nın kendi-veri/ dosyalarından (tek kaynak; maç sonu görevi orayı günceller) hesaplanır
+      - name: Kendi veriden puan durumu ve maçlar
+        run: |
+          mkdir -p kendi-veri
+          for f in fikstur.json sonuclar.csv; do curl -fsSL "https://raw.githubusercontent.com/sevketirtem/hadibaba/main/kendi-veri/$f" -o "kendi-veri/$f"; done
+          python3 scripts/kendi_veri.py
       # Yeni yazılara Gemini ile karakter sahnesi (scripts/kart_sahne.py); hata derlemeyi durdurmaz
       - name: Kart sahnesi (Gemini)
         env:
