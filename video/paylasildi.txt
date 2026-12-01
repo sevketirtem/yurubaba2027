@@ -258,3 +258,8 @@ tahmin-ligi-6 instagram
 tahmin-ligi-6 threads
 tahmin-ligi-6 facebook-story
 tahmin-ligi-6 instagram-story
+2026-12-01 facebook
+2026-12-01 instagram
+2026-12-01 threads
+2026-12-01 facebook-story
+2026-12-01 instagram-story
