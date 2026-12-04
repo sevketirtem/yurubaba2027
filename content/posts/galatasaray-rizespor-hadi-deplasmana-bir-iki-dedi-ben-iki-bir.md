@@ -31,8 +31,8 @@ Hadi'nin haklı olduğu yer var, önce onu yazayım ki "Yürü sadece bir tarafa
 Şimdi diğer yarısı:
 
 - Galatasaray evinde **yedi maçta 19 puan**. Altı galibiyet, bir beraberlik, sıfır yenilgi.
-- O yedi maçta **17 gol** attı. Gol yiyor, ama her seferinde bir fazlasını atıyor.
-- Rize'nin deplasmanda yendiği tek üst sıra takımı Amed. Fenerbahçe'ye evinde 0-3, Trabzonspor'a evinde 3-4 kaybetti. Büyükler karşısında gol atıyor, puan almıyor.
+- O yedi maçta **17 gol** attı. Gol yiyor, ama Çorum maçı dışında hep bir fazlasını atıyor.
+- Rize'nin deplasmanda yendiği tek üst sıra takımı Amed. Fenerbahçe'ye evinde 0-3, Trabzonspor'a evinde 3-4 kaybetti. Bu sezon büyüklere karşı puan yok.
 
 Yani iki rakam da doğru. Rize gol bulur. Galatasaray bir fazlasını bulur. Bu sezon RAMS Park'ın hikâyesi bu.
 
