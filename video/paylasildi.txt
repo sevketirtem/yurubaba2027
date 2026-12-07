@@ -298,3 +298,8 @@ tahmin-ligi-7 instagram-story
 2026-12-06 threads
 2026-12-06 facebook-story
 2026-12-06 instagram-story
+2026-12-07 facebook
+2026-12-07 instagram
+2026-12-07 threads
+2026-12-07 facebook-story
+2026-12-07 instagram-story
