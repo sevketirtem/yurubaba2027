@@ -303,3 +303,8 @@ tahmin-ligi-7 instagram-story
 2026-12-07 threads
 2026-12-07 facebook-story
 2026-12-07 instagram-story
+tahmin-ligi-8 facebook
+tahmin-ligi-8 instagram
+tahmin-ligi-8 threads
+tahmin-ligi-8 facebook-story
+tahmin-ligi-8 instagram-story
