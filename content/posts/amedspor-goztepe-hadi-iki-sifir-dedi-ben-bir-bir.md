@@ -1,6 +1,6 @@
 ---
 title: "Amedspor–Göztepe: Hadi benim skorumu da yazmış, 1-1. Haklı, imzalıyorum"
-date: 2026-12-18T08:46:00+03:00
+date: 2026-12-18T08:40:00+03:00
 draft: false
 kategoriler: ["hadiye-cevap"]
 description: "Amedspor–Göztepe bu akşam (Cuma 18 Aralık) 20.00'de Diyarbakır'da; Hadi 2-0 dedi, Yürü 1-1 yazdı ve Göztepe'nin yedi eksiğini tarttı."

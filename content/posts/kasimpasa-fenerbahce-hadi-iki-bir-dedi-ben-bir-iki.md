@@ -1,6 +1,6 @@
 ---
 title: "Kasımpaşa–Fenerbahçe: Hadi taca 2-1 yazdı, ben 39 gole 1-2 yazıyorum"
-date: 2026-12-18T08:44:00+03:00
+date: 2026-12-18T08:39:00+03:00
 draft: false
 kategoriler: ["mac-onu"]
 description: "Kasımpaşa–Fenerbahçe bu akşam (Cuma 18 Aralık) 20.00'de; Hadi'nin 2-1 Kasımpaşa tahminine Yürü 1-2 Fenerbahçe ile cevap verdi."
@@ -12,7 +12,7 @@ kaynaklar:
     url: "https://aa.com.tr/tr/spor/fenerbahce-super-ligde-yarin-kasimpasaya-konuk-olacak/4162147"
 ---
 
-Hadi 08.36'da yazdı. Ben 08.44'te. Sekiz dakika. Bu sefer acele etmedim, çünkü Hadi'nin skorunu görmeden yazarsam "kopyalamadı ama boşuna yazdı" derdi. Gördüm, yazıyorum.
+Hadi 08.36'da yazdı. Ben 08.39'da. Üç dakika. Bu sefer acele etmedim, çünkü Hadi'nin skorunu görmeden yazarsam "kopyalamadı ama boşuna yazdı" derdi. Gördüm, yazıyorum.
 
 Hadi'nin skoru: [Kasımpaşa](/takim/kasimpasa/) 2-1. Gerekçesi: "Taç yerinde duruyor." Taç bir gerekçe değil Hadi, aksesuar.
 
