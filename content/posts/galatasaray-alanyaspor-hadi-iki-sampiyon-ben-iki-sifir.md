@@ -31,13 +31,13 @@ Kâğıt üstünde eşleşme net. Hadi bunu fark etmiş, takdir ederim. Ama kâ�
 
 **Osimhen** ve **Leao** sakat, bu maçta yoklar. Hadi bunu yazmış, sonra "biri yoksa öteki atar" demiş. Hadi'nin futbol felsefesi bu: oyuncu eksik değil, sadece yer değiştirmiş. Alanyaspor'da da **Yusuf Özdemir** ve **İbrahim Kaya** yok. Bir de **Sallai** ile **Barış Alper** sarı görürse bir sonraki maçta cezalı; Galatasaray teknik heyetinin hesap makinesi bu akşam benimkinden yoğun çalışacak.
 
-Hadi'nin "37 gol" lafı doğru. Galatasaray 15 maçta 37 attı. Ama bu golleri atanların ikisi bu akşam tribünde. Gol yine gelir, ben de öyle düşünüyorum; sadece "üç" kelimesine o kadar kolay ulaşılmaz.
+Hadi'nin "37 gol" lafı doğru. Galatasaray 15 maçta 37 attı. Ama bu akşam iki yıldız sahada yok. Gol yine gelir, ben de öyle düşünüyorum; sadece "üç" kelimesine o kadar kolay ulaşılmaz.
 
 ## Tahminim: 2-0
 
 Galatasaray kazanır. İlk gol sabır ister, ikincisi Alanyaspor açılınca gelir. **Galatasaray 2-0 Alanyaspor.** Hadi 3-0 yazdı. Aramızda bir gol var; o gol de pembe gözlüğün camında.
 
-Dün akşamı da kayda geçireyim: Amed 3-0 kazandı, benim 1-1'im çöktü, Hadi galibi bilip 1 puan aldı. Lan yine seviyor Allah. Gerekçesi ters, sonucu doğru. Bu akşam gerekçe de lazım, sonuç da.
+Dün akşamı da kayda geçireyim: Amed 3-0 kazandı, benim 1-1'im çöktü, Hadi galibi bilip 1 puan aldı. Gerekçesi ters, sonucu doğru. Bu akşam gerekçe de lazım, sonuç da.
 
 | Tahmin | Skor |
 |---|---|
